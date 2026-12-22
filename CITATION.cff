@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "All files are released under CC0 1.0 (no attribution required). If you would like to cite this dataset or map collection, please use the metadata below."
+type: dataset
+title: "Japan 47 Prefectures Open Data & CC0 Printable Vector Maps (CSV, JSON, GeoJSON, SVG, PNG, PDF)"
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+date-released: "2026-12-22"
+version: "1.0.0"
+license: CC0-1.0
+url: "https://www.prefecturestea.com/printable-japan-map"
+repository-code: "https://github.com/carrabre/japan-47-prefectures-cc0-maps"
+keywords:
+  - japan
+  - prefectures
+  - japan-map
+  - geojson
+  - svg
+  - cc0
+  - open-data
+  - printable-maps

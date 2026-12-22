@@ -1,0 +1,34 @@
+{
+  "name": "japan-47-prefectures-cc0-maps",
+  "title": "Japan 47 Prefectures Open Data & CC0 Printable Maps",
+  "description": "Public domain (CC0 1.0) dataset of all 47 Japanese prefectures (CSV, JSON, GeoJSON) with kanji, hiragana, ISO 3166-2 codes, capitals, area, 2020/2025 census population, 25 printable national & regional maps (SVG/PNG/PDF), and 47 individual prefecture silhouette outlines.",
+  "version": "1.0.0",
+  "homepage": "https://www.prefecturestea.com/printable-japan-map",
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "title": "CC0 1.0 Universal Public Domain Dedication",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "japanese-prefectures-csv",
+      "path": "data/japanese-prefectures.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "japanese-prefectures-json",
+      "path": "data/japanese-prefectures.json",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "japan-prefectures-geojson",
+      "path": "data/japan-prefectures.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    }
+  ]
+}

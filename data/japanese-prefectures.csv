@@ -1,0 +1,48 @@
+﻿number,iso_3166_2,name,name_macron,kanji,hiragana,region,capital,capital_kanji,capital_hiragana,area_km2_2020,population_2020,population_2025_preliminary
+1,JP-01,Hokkaido,Hokkaidō,北海道,ほっかいどう,Hokkaido,Sapporo,札幌市,さっぽろし,83424.44,5224614,4985419
+2,JP-02,Aomori,Aomori,青森県,あおもりけん,Tohoku,Aomori,青森市,あおもりし,9645.64,1237984,1140395
+3,JP-03,Iwate,Iwate,岩手県,いわてけん,Tohoku,Morioka,盛岡市,もりおかし,15275.01,1210534,1125502
+4,JP-04,Miyagi,Miyagi,宮城県,みやぎけん,Tohoku,Sendai,仙台市,せんだいし,7282.29,2301996,2227240
+5,JP-05,Akita,Akita,秋田県,あきたけん,Tohoku,Akita,秋田市,あきたし,11637.52,959502,882100
+6,JP-06,Yamagata,Yamagata,山形県,やまがたけん,Tohoku,Yamagata,山形市,やまがたし,9323.15,1068027,993127
+7,JP-07,Fukushima,Fukushima,福島県,ふくしまけん,Tohoku,Fukushima,福島市,ふくしまし,13784.14,1833152,1711937
+8,JP-08,Ibaraki,Ibaraki,茨城県,いばらきけん,Kanto,Mito,水戸市,みとし,6097.39,2867009,2791207
+9,JP-09,Tochigi,Tochigi,栃木県,とちぎけん,Kanto,Utsunomiya,宇都宮市,うつのみやし,6408.09,1933146,1864833
+10,JP-10,Gunma,Gunma,群馬県,ぐんまけん,Kanto,Maebashi,前橋市,まえばしし,6362.28,1939110,1867582
+11,JP-11,Saitama,Saitama,埼玉県,さいたまけん,Kanto,Saitama,さいたま市,さいたまし,3797.75,7344765,7287169
+12,JP-12,Chiba,Chiba,千葉県,ちばけん,Kanto,Chiba,千葉市,ちばし,5157.57,6284480,6258512
+13,JP-13,Tokyo,Tōkyō,東京都,とうきょうと,Kanto,Tokyo,東京都,とうきょうと,2194.03,14047594,14246219
+14,JP-14,Kanagawa,Kanagawa,神奈川県,かながわけん,Kanto,Yokohama,横浜市,よこはまし,2416.11,9237337,9193657
+15,JP-15,Niigata,Niigata,新潟県,にいがたけん,Chubu,Niigata,新潟市,にいがたし,12583.96,2201272,2068476
+16,JP-16,Toyama,Toyama,富山県,とやまけん,Chubu,Toyama,富山市,とやまし,4247.58,1034814,985675
+17,JP-17,Ishikawa,Ishikawa,石川県,いしかわけん,Chubu,Kanazawa,金沢市,かなざわし,4190.94,1132526,1088221
+18,JP-18,Fukui,Fukui,福井県,ふくいけん,Chubu,Fukui,福井市,ふくいし,4190.52,766863,729386
+19,JP-19,Yamanashi,Yamanashi,山梨県,やまなしけん,Chubu,Kofu,甲府市,こうふし,4465.27,809974,779912
+20,JP-20,Nagano,Nagano,長野県,ながのけん,Chubu,Nagano,長野市,ながのし,13561.56,2048011,1954950
+21,JP-21,Gifu,Gifu,岐阜県,ぎふけん,Chubu,Gifu,岐阜市,ぎふし,10621.29,1978742,1891489
+22,JP-22,Shizuoka,Shizuoka,静岡県,しずおかけん,Chubu,Shizuoka,静岡市,しずおかし,7777.35,3633202,3468845
+23,JP-23,Aichi,Aichi,愛知県,あいちけん,Chubu,Nagoya,名古屋市,なごやし,5173.07,7542415,7449403
+24,JP-24,Mie,Mie,三重県,みえけん,Kansai,Tsu,津市,つし,5774.49,1770254,1694896
+25,JP-25,Shiga,Shiga,滋賀県,しがけん,Kansai,Otsu,大津市,おおつし,4017.38,1413610,1392439
+26,JP-26,Kyoto,Kyōto,京都府,きょうとふ,Kansai,Kyoto,京都市,きょうとし,4612.2,2578087,2502747
+27,JP-27,Osaka,Ōsaka,大阪府,おおさかふ,Kansai,Osaka,大阪市,おおさかし,1905.32,8837685,8764578
+28,JP-28,Hyogo,Hyōgo,兵庫県,ひょうごけん,Kansai,Kobe,神戸市,こうべし,8401.02,5465002,5323825
+29,JP-29,Nara,Nara,奈良県,ならけん,Kansai,Nara,奈良市,ならし,3690.94,1324473,1269180
+30,JP-30,Wakayama,Wakayama,和歌山県,わかやまけん,Kansai,Wakayama,和歌山市,わかやまし,4724.65,922584,864262
+31,JP-31,Tottori,Tottori,鳥取県,とっとりけん,Chugoku,Tottori,鳥取市,とっとりし,3507.14,553407,523732
+32,JP-32,Shimane,Shimane,島根県,しまねけん,Chugoku,Matsue,松江市,まつえし,6707.89,671126,629460
+33,JP-33,Okayama,Okayama,岡山県,おかやまけん,Chugoku,Okayama,岡山市,おかやまし,7114.33,1888432,1808664
+34,JP-34,Hiroshima,Hiroshima,広島県,ひろしまけん,Chugoku,Hiroshima,広島市,ひろしまし,8479.65,2799702,2683399
+35,JP-35,Yamaguchi,Yamaguchi,山口県,やまぐちけん,Chugoku,Yamaguchi,山口市,やまぐちし,6112.54,1342059,1264006
+36,JP-36,Tokushima,Tokushima,徳島県,とくしまけん,Shikoku,Tokushima,徳島市,とくしまし,4146.75,719559,675489
+37,JP-37,Kagawa,Kagawa,香川県,かがわけん,Shikoku,Takamatsu,高松市,たかまつし,1876.78,950244,907725
+38,JP-38,Ehime,Ehime,愛媛県,えひめけん,Shikoku,Matsuyama,松山市,まつやまし,5676.19,1334841,1260088
+39,JP-39,Kochi,Kōchi,高知県,こうちけん,Shikoku,Kochi,高知市,こうちし,7103.63,691527,643437
+40,JP-40,Fukuoka,Fukuoka,福岡県,ふくおかけん,Kyushu & Okinawa,Fukuoka,福岡市,ふくおかし,4986.51,5135214,5081879
+41,JP-41,Saga,Saga,佐賀県,さがけん,Kyushu & Okinawa,Saga,佐賀市,さがし,2440.69,811442,781214
+42,JP-42,Nagasaki,Nagasaki,長崎県,ながさきけん,Kyushu & Okinawa,Nagasaki,長崎市,ながさきし,4130.98,1312317,1232190
+43,JP-43,Kumamoto,Kumamoto,熊本県,くまもとけん,Kyushu & Okinawa,Kumamoto,熊本市,くまもとし,7409.46,1738301,1678090
+44,JP-44,Oita,Ōita,大分県,おおいたけん,Kyushu & Okinawa,Oita,大分市,おおいたし,6340.76,1123852,1076875
+45,JP-45,Miyazaki,Miyazaki,宮崎県,みやざきけん,Kyushu & Okinawa,Miyazaki,宮崎市,みやざきし,7735.22,1069576,1018904
+46,JP-46,Kagoshima,Kagoshima,鹿児島県,かごしまけん,Kyushu & Okinawa,Kagoshima,鹿児島市,かごしまし,9187.06,1588256,1512969
+47,JP-47,Okinawa,Okinawa,沖縄県,おきなわけん,Kyushu & Okinawa,Naha,那覇市,なはし,2282.59,1467480,1468220
