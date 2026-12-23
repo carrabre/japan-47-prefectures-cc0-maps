@@ -43,3 +43,12 @@ const japanGeo = await res.json();
 - [Japanese Tea Kanji Anki Deck](https://github.com/carrabre/japanese-tea-kanji-anki)
 - [Japan Konbini Tea Pocket Guide](https://github.com/carrabre/japan-konbini-tea-pocket-guide)
 - [Prefectures Tea MCP Server](https://github.com/carrabre/prefectures-tea-mcp)
+
+## Additional Free Japan Map Formats & 2027 Tools
+- **Excel Choropleth Map of Japan (Color 47 Prefectures by Value):** https://www.prefecturestea.com/japan-map-excel
+- **Editable PowerPoint Map of Japan (`.pptx`):** https://www.prefecturestea.com/japan-map-powerpoint
+- **3D Printable STL & Heightmap of Japan:** https://www.prefecturestea.com/japan-map-stl
+- **Clean GeoJSON Boundaries & Topology:** https://www.prefecturestea.com/japan-map-geojson
+- **Printable Japan Prefectures Classroom Test & Answer Key:** https://www.prefecturestea.com/japan-prefectures-test-printable
+- **47-City Japan Trip Dates & Weather Checker:** https://www.prefecturestea.com/japan-trip-dates
+- **2027 Japan Calendar (Reiwa 9 / 17 Holidays) & Sakura Forecast:** https://www.prefecturestea.com/printable-2027-japan-calendar · https://www.prefecturestea.com/japan-sakura-tea-travel-2027
