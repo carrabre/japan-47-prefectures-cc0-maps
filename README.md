@@ -7,6 +7,7 @@ Free **CC0 1.0 (Public Domain)** printable maps of Japan, 47 individual prefectu
 - **Complete 47 Prefectures Reference Table (Kanji, Capitals, Population):** https://www.prefecturestea.com/list-of-japanese-prefectures
 - **47 Individual Prefecture Silhouettes (SVG & PNG):** https://www.prefecturestea.com/japanese-prefecture-outlines
 - **Machine-Readable Site Index (`llms.txt`):** https://www.prefecturestea.com/llms.txt
+- **Hosted Streamable HTTP MCP Endpoint (4 Japan map tools, no auth):** `https://www.prefecturestea.com/mcp/japan-maps` (overview: https://www.prefecturestea.com/agents)
 
 ## What's Included
 
